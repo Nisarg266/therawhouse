@@ -35,8 +35,8 @@
         "slide_CdiRTh": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/a22eb686-423a-43f1-834f-5106d722cba4.png",
-            "image_mobile": "shopify://shop_images/43dc37f7-2c14-4ba0-a7ee-2783f218fddb.png",
+            "image": "shopify://shop_images/f2fed5d1-22bb-44ca-8e7b-fb31b38382f0.png",
+            "image_mobile": "shopify://shop_images/4c8ef2c9-ddc0-44f2-87f5-2467748d2560.png",
             "image_alt": "",
             "default_asset": "hero-slide-1.jpg",
             "subheading": "",
@@ -72,26 +72,6 @@
             "text_align": "center"
           }
         },
-        "slide_6djhG9": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/5edde4bb-536d-4652-8642-497d6897f189.png",
-            "image_mobile": "shopify://shop_images/e0906b13-f728-4a8f-bf5b-4136d88f06b7.png",
-            "image_alt": "",
-            "default_asset": "hero-slide-1.jpg",
-            "subheading": "",
-            "heading": "",
-            "description": "",
-            "button_label": "",
-            "button_link": "",
-            "button_2_label": "",
-            "button_2_link": "shopify://collections/lighting",
-            "overlay_color": "",
-            "overlay_opacity": 0,
-            "header_tone": "light",
-            "text_align": "center"
-          }
-        },
         "slide_3": {
           "type": "slide",
           "settings": {
@@ -117,7 +97,6 @@
         "slide_fLpmFf",
         "slide_CdiRTh",
         "slide_GMPEgd",
-        "slide_6djhG9",
         "slide_3"
       ],
       "settings": {
