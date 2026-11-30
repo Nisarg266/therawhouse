@@ -32,6 +32,26 @@
             "text_align": "center"
           }
         },
+        "slide_FQxxeP": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/3b7c5778-b55b-4ecf-a702-350b46dd84a2.png",
+            "image_mobile": "shopify://shop_images/af8d1d39-9e2b-46cf-b99c-31cff6a72ebe.png",
+            "image_alt": "",
+            "default_asset": "hero-slide-1.jpg",
+            "subheading": "",
+            "heading": "",
+            "description": "",
+            "button_label": "",
+            "button_link": "",
+            "button_2_label": "",
+            "button_2_link": "shopify://collections/lighting",
+            "overlay_color": "",
+            "overlay_opacity": 0,
+            "header_tone": "light",
+            "text_align": "center"
+          }
+        },
         "slide_CdiRTh": {
           "type": "slide",
           "settings": {
@@ -95,6 +115,7 @@
       },
       "block_order": [
         "slide_fLpmFf",
+        "slide_FQxxeP",
         "slide_CdiRTh",
         "slide_GMPEgd",
         "slide_3"
